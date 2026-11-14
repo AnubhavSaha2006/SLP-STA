@@ -1,6 +1,6 @@
 # SLP-STA: LP-based gate sizing and Vt assignment for ICCAD'25 CAD Contest Problem C
 
-B.Tech Project (BTP-I), IIT Guwahati, 2026. Author: Anubhav Saha. Supervisor: [supervisor name].
+B.Tech Project (BTP-I), Department of Computer Science and Engineering, IIT Guwahati, 2026. Author: Anubhav Saha.
 
 Given a placed ASAP7 design, the flow picks a new cell size / threshold-voltage flavour (and a clock tree)
 so that the total negative slack (TNS) and the total power both go down, while the result stays legal under
@@ -63,13 +63,17 @@ Linux x86-64 with Docker, about 25 GB of free disk, 16 GB RAM, 8 or more cores r
 docker build -t slp-sta-sizer -f docker/Dockerfile docker
 ```
 
-**2. Get the contest data.** The ICCAD 2025 CAD Contest Problem C package (`ICCAD25_PorbC.zip`, about 1 GB,
-ASAP7 libraries + testcases + evaluation script) is not redistributed here. Download it from the contest
-([download link]) and unpack it into `data/`:
+**2. Get the contest data.** The ICCAD 2025 CAD Contest Problem C package (about 1 GB: ASAP7 libraries,
+the six testcases and the organizers' evaluation script) belongs to the contest and is not redistributed here.
+Download the "Test Cases" of Problem C from the contest page
+<https://www.iccad-contest.org/2025/Problems.html> and pass the downloaded zip (or the unpacked folder) to:
 
 ```bash
-bash scripts/setup_data.sh /path/to/ICCAD25_PorbC.zip
+bash scripts/setup_data.sh /path/to/the/download
 ```
+
+It finds `ASAP7/`, `ICCAD25_testcases/` and `openRoad_eval_script/` inside (also in nested zips), copies them to
+`data/` and lists the six designs.
 
 **3. Build the compiled modules** (inside the image, a few seconds):
 
@@ -114,7 +118,26 @@ The last column of the printed table says whether TNS, power and the changelist 
 - Paths can be changed with `ICCAD_DATA` (contest package), `SLP_RUNS` (outputs) and `OPENROAD` (binary).
 - If NumPy 2 is installed in the image, scipy 1.8 fails to import: keep `numpy==1.24.4` as in the Dockerfile.
 
+## Demo on a prepared machine
+
+When the image is built and `data/` is set up, a full run of one design is a single command (also over ssh; no
+display needed):
+
+```bash
+bash scripts/docker_run.sh bash scripts/run_design.sh aes        # ~70 s: CTS, sizer, evaluation, check
+```
+
+For a long run over ssh, keep it running after a disconnect:
+`nohup bash scripts/docker_run.sh bash scripts/run_all.sh > all.log 2>&1 &` and follow it with `tail -f all.log`.
+
+## Citation
+
+The problem and benchmarks: Y.-C. Lu, R. Liang, W.-H. Liu, H. Ren, "2025 ICCAD CAD Contest Problem C: Incremental
+Placement Optimization Beyond Detailed Placement: Simultaneous Gate Sizing, Buffering, and Cell Relocation,"
+ICCAD 2025.
+
 ## License
 
-[to be decided] Parts of `src/rsgraph.cpp` follow OpenSTA's `Power.cc` (GPL-3.0), so the repository is
-distributed under GPL-3.0-compatible terms.
+GPL-3.0 (see `LICENSE`). The power evaluation in `src/rsgraph.cpp` follows OpenSTA's `Power.cc`, which is
+GPL-3.0; OpenROAD / OpenSTA themselves are not included and are built inside the Docker image. The contest data
+is not part of this repository.
