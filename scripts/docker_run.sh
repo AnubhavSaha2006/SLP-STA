@@ -5,4 +5,4 @@
 IMG=${IMG:-slp-sta-sizer}
 ROOT=$(dirname "$(dirname "$(readlink -f "$0")")")
 TTY=""; [ -t 0 ] && TTY="-it"
-exec docker run --rm $TTY -u "$(id -u):$(id -g)" -e HOME=/tmp -v "$ROOT":/work -w /work "$IMG" "${@:-bash}"
+exec docker run --rm --entrypoint= $TTY -u "$(id -u):$(id -g)" -e HOME=/tmp -v "$ROOT":/work -w /work "$IMG" "${@:-bash}"
