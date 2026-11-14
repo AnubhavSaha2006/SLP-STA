@@ -1,0 +1,30 @@
+{
+ "design": "pci_bridge32",
+ "sol": "/work/runs/pci_bridge32/slp_final",
+ "eco_errors": [],
+ "n_eco_errors": 0,
+ "n_size_cell": 5704,
+ "n_insert_buffer": 157,
+ "check_placement_ok": true,
+ "missing_in_sol": [],
+ "extra_in_sol": [],
+ "n_netlist_mismatch": 0,
+ "netlist_mismatch_examples": [],
+ "io_changed": [],
+ "fixed_moved": [],
+ "avg_disp_sites": 0.27028368207757836,
+ "n_moved": 1062,
+ "initial": {
+  "tns": -388608.81,
+  "wns": -476.48,
+  "power": 0.128
+ },
+ "final": {
+  "tns": -15405.42,
+  "wns": -99.85,
+  "power": 0.0475
+ },
+ "dTNS_pct": -96.03575122241824,
+ "dPower_pct": -62.89062500000001,
+ "VALID": true
+}

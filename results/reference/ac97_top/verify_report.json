@@ -1,0 +1,30 @@
+{
+ "design": "ac97_top",
+ "sol": "/work/runs/ac97_top/slp_final",
+ "eco_errors": [],
+ "n_eco_errors": 0,
+ "n_size_cell": 1750,
+ "n_insert_buffer": 88,
+ "check_placement_ok": true,
+ "missing_in_sol": [],
+ "extra_in_sol": [],
+ "n_netlist_mismatch": 0,
+ "netlist_mismatch_examples": [],
+ "io_changed": [],
+ "fixed_moved": [],
+ "avg_disp_sites": 0.30748387096774193,
+ "n_moved": 763,
+ "initial": {
+  "tns": -197847.62,
+  "wns": -266.22,
+  "power": 0.136
+ },
+ "final": {
+  "tns": -80516.41,
+  "wns": -125.8,
+  "power": 0.0535
+ },
+ "dTNS_pct": -59.30382685422246,
+ "dPower_pct": -60.66176470588236,
+ "VALID": true
+}

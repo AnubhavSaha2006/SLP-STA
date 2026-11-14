@@ -1,0 +1,30 @@
+{
+ "design": "des",
+ "sol": "/work/runs/des/slp_final",
+ "eco_errors": [],
+ "n_eco_errors": 0,
+ "n_size_cell": 1089,
+ "n_insert_buffer": 17,
+ "check_placement_ok": true,
+ "missing_in_sol": [],
+ "extra_in_sol": [],
+ "n_netlist_mismatch": 0,
+ "netlist_mismatch_examples": [],
+ "io_changed": [],
+ "fixed_moved": [],
+ "avg_disp_sites": 0.6732844195079845,
+ "n_moved": 393,
+ "initial": {
+  "tns": -2049.19,
+  "wns": -71.6,
+  "power": 0.0158
+ },
+ "final": {
+  "tns": -1727.3,
+  "wns": -60.94,
+  "power": 0.0154
+ },
+ "dTNS_pct": -15.708157857494918,
+ "dPower_pct": -2.5316455696202596,
+ "VALID": true
+}

@@ -1,0 +1,30 @@
+{
+ "design": "aes",
+ "sol": "/work/runs/aes/slp_final",
+ "eco_errors": [],
+ "n_eco_errors": 0,
+ "n_size_cell": 2533,
+ "n_insert_buffer": 35,
+ "check_placement_ok": true,
+ "missing_in_sol": [],
+ "extra_in_sol": [],
+ "n_netlist_mismatch": 0,
+ "netlist_mismatch_examples": [],
+ "io_changed": [],
+ "fixed_moved": [],
+ "avg_disp_sites": 0.15957204643751421,
+ "n_moved": 217,
+ "initial": {
+  "tns": -6833.96,
+  "wns": -62.31,
+  "power": 0.0374
+ },
+ "final": {
+  "tns": -1611.26,
+  "wns": -27.64,
+  "power": 0.0347
+ },
+ "dTNS_pct": -76.42274757241775,
+ "dPower_pct": -7.219251336898399,
+ "VALID": true
+}

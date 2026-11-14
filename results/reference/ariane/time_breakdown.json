@@ -1,0 +1,103 @@
+{
+ "total_s": 438.6578133190051,
+ "cpu_self_s": 481.36,
+ "cpu_children_s": 187.59,
+ "breakdown": {
+  "LP: solve (HiGHS + row generation)": {
+   "s": 182.146245514974,
+   "calls": 7
+  },
+  "Final official evaluation (fresh OpenROAD run)": {
+   "s": 41.49604206997901,
+   "calls": 1
+  },
+  "Snapshot: build arrays, propagate": {
+   "s": 38.31585930194706,
+   "calls": 7
+  },
+  "LP: build matrix": {
+   "s": 28.939371271058917,
+   "calls": 7
+  },
+  "Other (Python glue, repair bookkeeping, logging)": {
+   "s": 24.862322341650724,
+   "calls": 0
+  },
+  "Model: timing terms (Python)": {
+   "s": 24.29215696081519,
+   "calls": 7
+  },
+  "STA: per-endpoint slack queries": {
+   "s": 24.023362308740616,
+   "calls": 47
+  },
+  "STA: total power query (report design power)": {
+   "s": 13.584490158595145,
+   "calls": 28
+  },
+  "Legalization": {
+   "s": 10.239656245335937,
+   "calls": 6
+  },
+  "Load design": {
+   "s": 8.413363115862012,
+   "calls": 1
+  },
+  "Model: power terms (Python)": {
+   "s": 8.140387742780149,
+   "calls": 3
+  },
+  "STA: slew/cap check, all nets": {
+   "s": 7.707703368738294,
+   "calls": 8
+  },
+  "STA: TNS/WNS query": {
+   "s": 7.285908846184611,
+   "calls": 30
+  },
+  "STA: re-estimate parasitics (estimate_parasitics -placement)": {
+   "s": 4.925802883692086,
+   "calls": 1785
+  },
+  "Pre-repair on the model": {
+   "s": 3.847528947517276,
+   "calls": 3
+  },
+  "Metrics (measure)": {
+   "s": 3.1096189226955175,
+   "calls": 2
+  },
+  "Model: power/activity dump (OpenSTA Tcl)": {
+   "s": 1.9094671150669456,
+   "calls": 3
+  },
+  "Apply moves (swapMaster)": {
+   "s": 1.7983469339087605,
+   "calls": 49
+  },
+  "Repair: fan-in cone search": {
+   "s": 1.627477029338479,
+   "calls": 22
+  },
+  "Round LP solution": {
+   "s": 0.7589851943776011,
+   "calls": 7
+  },
+  "STA: slew/cap check, touched nets": {
+   "s": 0.6024810299277306,
+   "calls": 11
+  },
+  "Write DEF + changelist": {
+   "s": 0.34924838319420815,
+   "calls": 1
+  },
+  "STA: worst-path queries (repair)": {
+   "s": 0.21044371277093887,
+   "calls": 1647
+  },
+  "Repair: side-input search": {
+   "s": 0.0715439198538661,
+   "calls": 251
+  }
+ }
+}

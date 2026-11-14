@@ -1,0 +1,50 @@
+{
+ "tns_ps": -15405.421,
+ "wns_ps": -99.854,
+ "sequential": {
+  "internal": 0.02283105,
+  "switching": 0.001708046,
+  "leakage": 4.175905e-05,
+  "total": 0.02458086
+ },
+ "combinational": {
+  "internal": 0.003820496,
+  "switching": 0.005567487,
+  "leakage": 3.97573e-05,
+  "total": 0.00942774
+ },
+ "total": {
+  "internal": 0.03410921,
+  "switching": 0.0132746,
+  "leakage": 8.953038e-05,
+  "total": 0.04747334
+ },
+ "power_w": 0.04747334,
+ "changes": 5704,
+ "footprint_changes": 938,
+ "avg_disp_sites": 0.16508817766165904,
+ "runtime_s": 69.5423538684845,
+ "baseline": {
+  "combinational": {
+   "internal": 0.004162884,
+   "leakage": 6.126069e-05,
+   "switching": 0.005667144,
+   "total": 0.009891288
+  },
+  "power_w": 0.1278701,
+  "sequential": {
+   "internal": 0.1161073,
+   "leakage": 4.175893e-05,
+   "switching": 0.001830608,
+   "total": 0.1179797
+  },
+  "tns_ps": -388608.812,
+  "total": {
+   "internal": 0.1202693,
+   "leakage": 0.0001030181,
+   "switching": 0.007497747,
+   "total": 0.1278701
+  },
+  "wns_ps": -476.483
+ }
+}

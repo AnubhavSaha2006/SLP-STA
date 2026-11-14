@@ -1,0 +1,103 @@
+{
+ "total_s": 258.3003866346553,
+ "cpu_self_s": 353.72,
+ "cpu_children_s": 5.5600000000000005,
+ "breakdown": {
+  "LP: solve (HiGHS + row generation)": {
+   "s": 195.16156131681055,
+   "calls": 11
+  },
+  "STA: per-endpoint slack queries": {
+   "s": 10.35122634563595,
+   "calls": 72
+  },
+  "STA: TNS/WNS query": {
+   "s": 8.615342192351818,
+   "calls": 66
+  },
+  "LP: build matrix": {
+   "s": 7.479088915511966,
+   "calls": 11
+  },
+  "Snapshot: build arrays, propagate": {
+   "s": 6.490779425948858,
+   "calls": 11
+  },
+  "Final official evaluation (fresh OpenROAD run)": {
+   "s": 5.5778015442192554,
+   "calls": 1
+  },
+  "Model: timing terms (Python)": {
+   "s": 4.889537528157234,
+   "calls": 11
+  },
+  "Other (Python glue, repair bookkeeping, logging)": {
+   "s": 4.0221024034544826,
+   "calls": 0
+  },
+  "Load design": {
+   "s": 3.2864313879981637,
+   "calls": 1
+  },
+  "STA: re-estimate parasitics (estimate_parasitics -placement)": {
+   "s": 3.0820917347446084,
+   "calls": 4579
+  },
+  "Model: power terms (Python)": {
+   "s": 1.8439947199076414,
+   "calls": 6
+  },
+  "STA: total power query (report design power)": {
+   "s": 1.4270442202687263,
+   "calls": 44
+  },
+  "Legalization": {
+   "s": 1.098085074685514,
+   "calls": 10
+  },
+  "Repair: fan-in cone search": {
+   "s": 1.0348921129480004,
+   "calls": 20
+  },
+  "Pre-repair on the model": {
+   "s": 0.6777277085930109,
+   "calls": 6
+  },
+  "Model: power/activity dump (OpenSTA Tcl)": {
+   "s": 0.6398919187486172,
+   "calls": 6
+  },
+  "STA: slew/cap check, all nets": {
+   "s": 0.6213666573166847,
+   "calls": 12
+  },
+  "STA: slew/cap check, touched nets": {
+   "s": 0.5795539589598775,
+   "calls": 18
+  },
+  "Apply moves (swapMaster)": {
+   "s": 0.5381918475031853,
+   "calls": 78
+  },
+  "Metrics (measure)": {
+   "s": 0.29830887261778116,
+   "calls": 2
+  },
+  "STA: worst-path queries (repair)": {
+   "s": 0.2973169479519129,
+   "calls": 4345
+  },
+  "Round LP solution": {
+   "s": 0.2047156821936369,
+   "calls": 11
+  },
+  "Repair: side-input search": {
+   "s": 0.05907746497541666,
+   "calls": 3725
+  },
+  "Write DEF + changelist": {
+   "s": 0.024256653152406216,
+   "calls": 1
+  }
+ }
+}

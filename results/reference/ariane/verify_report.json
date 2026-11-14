@@ -1,0 +1,30 @@
+{
+ "design": "ariane",
+ "sol": "/workspace/output/iccad25/results/ariane/slp_timeA18",
+ "eco_errors": [],
+ "n_eco_errors": 0,
+ "n_size_cell": 35825,
+ "n_insert_buffer": 0,
+ "check_placement_ok": true,
+ "missing_in_sol": [],
+ "extra_in_sol": [],
+ "n_netlist_mismatch": 0,
+ "netlist_mismatch_examples": [],
+ "io_changed": [],
+ "fixed_moved": [],
+ "avg_disp_sites": 0.009306724676061667,
+ "n_moved": 197,
+ "initial": {
+  "tns": -3131.37,
+  "wns": -58.88,
+  "power": 0.0455
+ },
+ "final": {
+  "tns": -109.51,
+  "wns": -11.59,
+  "power": 0.0433
+ },
+ "dTNS_pct": -96.50280867479728,
+ "dPower_pct": -4.835164835164837,
+ "VALID": true
+}

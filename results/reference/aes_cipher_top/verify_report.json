@@ -1,0 +1,30 @@
+{
+ "design": "aes_cipher_top",
+ "sol": "/work/runs/aes_cipher_top/slp_final",
+ "eco_errors": [],
+ "n_eco_errors": 0,
+ "n_size_cell": 4503,
+ "n_insert_buffer": 30,
+ "check_placement_ok": true,
+ "missing_in_sol": [],
+ "extra_in_sol": [],
+ "n_netlist_mismatch": 0,
+ "netlist_mismatch_examples": [],
+ "io_changed": [],
+ "fixed_moved": [],
+ "avg_disp_sites": 0.4299226139294927,
+ "n_moved": 1469,
+ "initial": {
+  "tns": -13967.68,
+  "wns": -93.91,
+  "power": 0.0784
+ },
+ "final": {
+  "tns": -2317.74,
+  "wns": -25.8,
+  "power": 0.078
+ },
+ "dTNS_pct": -83.40640679053357,
+ "dPower_pct": -0.51020408163265,
+ "VALID": true
+}

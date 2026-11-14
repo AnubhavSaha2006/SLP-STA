@@ -1,0 +1,103 @@
+{
+ "total_s": 28.126918099820614,
+ "cpu_self_s": 54.480000000000004,
+ "cpu_children_s": 4.95,
+ "breakdown": {
+  "Final official evaluation (fresh OpenROAD run)": {
+   "s": 4.9624125668779016,
+   "calls": 1
+  },
+  "STA: per-endpoint slack queries": {
+   "s": 4.788487954065204,
+   "calls": 45
+  },
+  "LP: solve (HiGHS + row generation)": {
+   "s": 4.660171689465642,
+   "calls": 5
+  },
+  "Load design": {
+   "s": 3.067810387350619,
+   "calls": 1
+  },
+  "STA: TNS/WNS query": {
+   "s": 2.153563130646944,
+   "calls": 30
+  },
+  "Other (Python glue, repair bookkeeping, logging)": {
+   "s": 1.7558609815314412,
+   "calls": 0
+  },
+  "Snapshot: build arrays, propagate": {
+   "s": 1.4746370380744338,
+   "calls": 5
+  },
+  "LP: build matrix": {
+   "s": 0.9710441203787923,
+   "calls": 5
+  },
+  "STA: total power query (report design power)": {
+   "s": 0.9636815125122666,
+   "calls": 21
+  },
+  "Model: timing terms (Python)": {
+   "s": 0.8008564189076424,
+   "calls": 5
+  },
+  "Model: power terms (Python)": {
+   "s": 0.49599489104002714,
+   "calls": 3
+  },
+  "STA: re-estimate parasitics (estimate_parasitics -placement)": {
+   "s": 0.45093419030308723,
+   "calls": 1874
+  },
+  "Legalization": {
+   "s": 0.36555015482008457,
+   "calls": 5
+  },
+  "Metrics (measure)": {
+   "s": 0.24667406734079123,
+   "calls": 2
+  },
+  "STA: worst-path queries (repair)": {
+   "s": 0.19124643318355083,
+   "calls": 1753
+  },
+  "Pre-repair on the model": {
+   "s": 0.17085444182157516,
+   "calls": 3
+  },
+  "Repair: fan-in cone search": {
+   "s": 0.12611809372901917,
+   "calls": 25
+  },
+  "STA: slew/cap check, all nets": {
+   "s": 0.10448660049587488,
+   "calls": 6
+  },
+  "Apply moves (swapMaster)": {
+   "s": 0.10294702928513288,
+   "calls": 51
+  },
+  "Repair: side-input search": {
+   "s": 0.09085923060774803,
+   "calls": 1774
+  },
+  "Model: power/activity dump (OpenSTA Tcl)": {
+   "s": 0.07418142911046743,
+   "calls": 3
+  },
+  "STA: slew/cap check, touched nets": {
+   "s": 0.06829585507512093,
+   "calls": 9
+  },
+  "Round LP solution": {
+   "s": 0.028841532766819,
+   "calls": 5
+  },
+  "Write DEF + changelist": {
+   "s": 0.011408350430428982,
+   "calls": 1
+  }
+ }
+}

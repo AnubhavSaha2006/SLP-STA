@@ -1,0 +1,8 @@
+# contest data (not redistributable; see README) and run outputs
+data/
+runs/
+runs_all.txt
+# compiled extension modules (built by src/build_ext.sh)
+src/*.so
+__pycache__/
+*.pyc

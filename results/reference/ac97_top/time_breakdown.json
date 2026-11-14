@@ -1,0 +1,103 @@
+{
+ "total_s": 27.31715507246554,
+ "cpu_self_s": 40.15,
+ "cpu_children_s": 5.2299999999999995,
+ "breakdown": {
+  "Final official evaluation (fresh OpenROAD run)": {
+   "s": 5.242225591093302,
+   "calls": 1
+  },
+  "LP: solve (HiGHS + row generation)": {
+   "s": 4.551499153487384,
+   "calls": 5
+  },
+  "Load design": {
+   "s": 3.135437350720167,
+   "calls": 1
+  },
+  "Other (Python glue, repair bookkeeping, logging)": {
+   "s": 2.714840577915311,
+   "calls": 0
+  },
+  "STA: per-endpoint slack queries": {
+   "s": 2.451451761648059,
+   "calls": 27
+  },
+  "Snapshot: build arrays, propagate": {
+   "s": 1.9228100702166557,
+   "calls": 5
+  },
+  "LP: build matrix": {
+   "s": 1.6154172904789448,
+   "calls": 5
+  },
+  "STA: total power query (report design power)": {
+   "s": 1.38855245616287,
+   "calls": 23
+  },
+  "Model: timing terms (Python)": {
+   "s": 1.2298892149701715,
+   "calls": 5
+  },
+  "STA: TNS/WNS query": {
+   "s": 0.7418128792196512,
+   "calls": 18
+  },
+  "STA: re-estimate parasitics (estimate_parasitics -placement)": {
+   "s": 0.4215089399367571,
+   "calls": 3558
+  },
+  "Legalization": {
+   "s": 0.40387565176934004,
+   "calls": 5
+  },
+  "Model: power terms (Python)": {
+   "s": 0.3625449277460575,
+   "calls": 1
+  },
+  "STA: worst-path queries (repair)": {
+   "s": 0.23135336115956306,
+   "calls": 3468
+  },
+  "STA: slew/cap check, all nets": {
+   "s": 0.22491181176155806,
+   "calls": 3
+  },
+  "Metrics (measure)": {
+   "s": 0.2192461509257555,
+   "calls": 2
+  },
+  "STA: slew/cap check, touched nets": {
+   "s": 0.1577234137803316,
+   "calls": 9
+  },
+  "Apply moves (swapMaster)": {
+   "s": 0.06628770474344492,
+   "calls": 25
+  },
+  "Model: power/activity dump (OpenSTA Tcl)": {
+   "s": 0.06021197326481342,
+   "calls": 1
+  },
+  "Repair: side-input search": {
+   "s": 0.04850907623767853,
+   "calls": 3411
+  },
+  "Round LP solution": {
+   "s": 0.03899918403476477,
+   "calls": 5
+  },
+  "Pre-repair on the model": {
+   "s": 0.03779108077287674,
+   "calls": 1
+  },
+  "Repair: fan-in cone search": {
+   "s": 0.0343529274687171,
+   "calls": 1
+  },
+  "Write DEF + changelist": {
+   "s": 0.015902522951364517,
+   "calls": 1
+  }
+ }
+}
