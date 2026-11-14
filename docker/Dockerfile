@@ -1,6 +1,6 @@
 # Environment of the SLP-STA sizer: the MLCAD'25 contest build of OpenROAD (pinned), Python 3.10 with
 # numpy 1.24.4 / scipy 1.8.0 / highspy 1.7.2 (the versions all reported results were produced with).
-# Build (about 1 hour, ~20 GB):   docker build -t slp-sta-sizer -f docker/Dockerfile docker
+# Build (about 1 hour, image ~13 GB):   docker build -t slp-sta-sizer -f docker/Dockerfile docker
 FROM ubuntu:22.04
 ARG DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && apt-get install -y --no-install-recommends \

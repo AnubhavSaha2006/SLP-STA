@@ -53,7 +53,7 @@ results/reference/     our results: evaluation, time breakdown and changelist fo
 
 ## Requirements
 
-Linux x86-64 with Docker, about 25 GB of free disk, 16 GB RAM, 8 or more cores recommended. No GPU needed.
+Linux x86-64 with Docker, about 25 GB of free disk (the image is about 13 GB), 16 GB RAM, 8 or more cores recommended. No GPU needed.
 
 ## How to run
 
