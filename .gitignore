@@ -7,3 +7,4 @@ src/*.so
 __pycache__/
 *.pyc
 docker_build.log
+.venv/

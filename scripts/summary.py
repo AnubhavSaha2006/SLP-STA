@@ -1,6 +1,7 @@
 """Print the result of one run: baseline -> final TNS / power (organizers' evaluator), verification, time.
-Usage: python3 scripts/summary.py <design> [tag] [wall seconds]"""
+Usage: python3 scripts/summary.py <design> [tag]"""
 import json
+import re
 import os
 import os.path as osp
 import sys
@@ -26,8 +27,12 @@ if osp.exists(vr):
         r["VALID"], r["n_eco_errors"], r["n_netlist_mismatch"], r["check_placement_ok"]))
 tb = osp.join(out, "time_breakdown.json")
 if osp.exists(tb):
-    print("  sizer time %.0f s (breakdown: %s)" % (json.load(open(tb))["total_s"], tb))
-if len(sys.argv) > 3:
-    print("  wall time CTS + sizer + evaluation: %s s" % sys.argv[3])
+    # same definition as "Time ours" in the report: clock-tree synthesis + sizer (incl. the official evaluation)
+    t = json.load(open(tb))["total_s"]
+    cl = osp.join(RUNS, d, "cts.log")
+    if d != "ariane" and osp.exists(cl):
+        m = re.search(r"CTS DONE: ([\d.]+) s", open(cl).read())
+        t += float(m.group(1)) if m else 0.0
+    print("  time: %.0f s" % t)
 print("  outputs: %s/%s.sol.def, %s.sol.changelist" % (out, d, d))
 print("=" * 72)

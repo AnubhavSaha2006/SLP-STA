@@ -47,7 +47,7 @@ src/                   the flow
   build_ext.sh           builds the five modules
   tcl/eval_official.tcl  the organizers' evaluation script, parameterized by design
 config/baselines.json  the organizers' evaluation of every original input (the 0% point)
-scripts/               run_design.sh, run_all.sh, make_table.py, summary.py, setup_data.sh, docker_run.sh
+scripts/               run_design.sh, run_list.sh, run_all.sh, make_table.py, summary.py, setup_data.sh, docker_run.sh
 results/reference/     our results: evaluation, time breakdown and changelist for each design
 ```
 
@@ -107,6 +107,17 @@ bash scripts/docker_run.sh bash scripts/run_all.sh
 
 The last column of the printed table says whether TNS, power and the changelist are identical to
 `results/reference/`. Run times depend on the machine; the results do not.
+
+**6. Run a chosen list of designs** one after the other, with a results table for just those designs:
+
+```bash
+bash scripts/docker_run.sh bash scripts/run_list.sh des aes ac97_top
+bash scripts/docker_run.sh bash scripts/run_list.sh -t mytag pci_bridge32 ariane   # results under a new tag
+bash scripts/docker_run.sh bash scripts/run_list.sh all                            # same as step 5
+```
+
+Valid design names: `aes`, `des`, `ac97_top`, `aes_cipher_top`, `pci_bridge32`, `ariane`. An unknown name stops
+the script before anything runs; a design that fails is reported and the others still run.
 
 ## Notes
 

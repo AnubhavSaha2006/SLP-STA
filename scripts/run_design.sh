@@ -13,7 +13,6 @@ export SLP_RUNS=$RUNS ICCAD_DATA=${ICCAD_DATA:-$ROOT/data}
 export SLP_T_NO_VTUP=1 SLP_GUARD_CONE=1 SLP_LEGAL_GUARD=1 SLP_ARGS=p_both=0 SLP_T_SCOPE=10 SLP_STOP_FRAC=0.05 \
        SLP_PART=8 SLP_LIGHT_MEASURE=1 STA_THREADS=8 SLP_PROCS_TIMING=1 SLP_PROCS_MIN=3000 CTS_QUIET=1
 if [ "$d" = ariane ]; then export SLP_START=orig SLP_PROCS=2; else export SLP_PROCS=4; fi
-t0=$(date +%s)
 if [ "$d" != ariane ]; then
   echo "[$(date +%T)] $d: CTS"
   bash "$ROOT/src/run_or.sh" iccad_cts.py "$d" cts > "$RUNS/$d/cts.log" 2>&1
@@ -22,7 +21,6 @@ fi
 echo "[$(date +%T)] $d: sizer (log: $RUNS/$d/$tag.log)"
 bash "$ROOT/src/run_or.sh" profile_lp.py "$d" "$tag" > "$RUNS/$d/$tag.log" 2>&1 || true
 grep -q "OFFICIAL EVAL" "$RUNS/$d/$tag.log" || { echo "sizer failed, see $RUNS/$d/$tag.log"; exit 1; }
-t1=$(date +%s)
 echo "[$(date +%T)] $d: independent verification"
 python3 "$ROOT/src/iccad_verify.py" compare "$d" "$RUNS/$d/slp_$tag" > "$RUNS/$d/${tag}_verify.log" 2>&1 || true
-python3 "$ROOT/scripts/summary.py" "$d" "$tag" $((t1 - t0))
+python3 "$ROOT/scripts/summary.py" "$d" "$tag"
